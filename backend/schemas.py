@@ -24,6 +24,7 @@ class PredictionResponse(BaseModel):
     ecosystem_risk: float
     ecosystem_risk_label: str
     model_type: str
+    model_tree_spread_c: float
     warning: str
 
 class ProfileRequest(PredictionRequest):
